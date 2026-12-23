@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Click Speed</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Armenian:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <a href="click-speed.html" class="active">⚡ Click Speed</a>
+    <a href="todo.html" class="">📝 Todo List</a>
+  </nav>
+  <main class="card center">
+    <h1>Click Speed ⚡</h1>
+    <p class="muted">Որքա՞ն արագ կարող ես սեղմել 10 վայրկյանում։</p>
+    <div class="stats">
+      <div>Միավոր<strong id="score">0</strong></div>
+      <div>Ժամանակ<strong id="time">10.0</strong></div>
+      <div>Ռեկորդ<strong id="best">0</strong></div>
+    </div>
+    <div class="ring" id="ring">
+      <button class="click-button" id="clickButton" disabled>CLICK</button>
+    </div>
+    <p class="result" id="result" aria-live="polite">Սեղմիր Start Game՝ սկսելու համար։</p>
+    <button class="button" id="startButton">Start Game</button>
+    <p class="muted">0–10 Beginner, 11–20 Good, 21–30 Excellent, 31+ Legendary</p>
+  </main>
+  <script src="js/click-speed.js"></script>
+</body>
+</html>

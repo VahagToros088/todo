@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo List</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Armenian:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <a href="click-speed.html" class="">⚡ Click Speed</a>
+    <a href="todo.html" class="active">📝 Todo List</a>
+  </nav>
+  <main class="card">
+    <h1>Todo List 📝</h1>
+    <div class="row">
+      <input id="taskInput" type="text" maxlength="100" placeholder="Նոր առաջադրանք..." aria-label="Նոր առաջադրանք">
+      <button class="button" id="addButton">Ավելացնել</button>
+    </div>
+    <div class="stats">
+      <div>Ընդհանուր<strong id="totalCount">0</strong></div>
+      <div>Կատարված<strong id="doneCount">0</strong></div>
+      <div>Առաջընթաց<strong id="percent">0%</strong></div>
+    </div>
+    <div class="progress"><div id="progressBar"></div></div>
+    <ul id="taskList"></ul>
+    <p class="muted center" id="emptyText">Ցանկը դատարկ է։ Ավելացրու առաջին առաջադրանքը։</p>
+  </main>
+  <script src="js/todo.js"></script>
+</body>
+</html>
